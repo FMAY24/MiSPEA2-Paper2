@@ -1,0 +1,91 @@
+{
+  "release": "P7_11_CORRECTED_CONFIRMATORY_540_V1",
+  "matched_seed_blocks": 90,
+  "runs": 540,
+  "evaluations": 103680,
+  "false_penalties": 0,
+  "final_points": 12801,
+  "checkpoints": 4320,
+  "recorded_gate_passes": 33,
+  "recorded_fast_vs_full_cases": 36,
+  "archived_hash_matches_at_extraction": 596,
+  "MaximumEnergyResidual_kW": 1.77635683940025e-15,
+  "MaximumConverterViolation_kW": 8.88178419700125e-16,
+  "MaximumSOCViolation_kWh": 8.88178419700125e-16,
+  "Annual_demand_kWh": 6858.349996,
+  "Annual_DC_PV_kWh": 11498.7511854,
+  "cost_coefficients": [
+    1390.7763902249608,
+    1767.260151774359,
+    2095.504823311857,
+    1246.8047343529945
+  ],
+  "max_discrepancy_vs_archive": {
+    "NormalizedHV": 7.771561172376096e-16,
+    "LOO_IGDPlus": 6.591949208711867e-17,
+    "NPC_cashflow_RM": 4.001776687800884e-11,
+    "PValue": 5.273559366969494e-16,
+    "DirectionalRankBiserial": 4.996003610813204e-16,
+    "MedianPreferredDifference": 1.5265566588595902e-15,
+    "Holm": 5.551115123125783e-16
+  },
+  "max_NPC_replay_error_RM": 4.72937244921923e-11,
+  "max_SSR_replay_error": 7.7715611723761e-16,
+  "dispatch_recorded_maxima": {
+    "PVLoadPriorityError_kW": 1.11022302462516e-16,
+    "ExportBeforeAvailableBatteryChargingHours": 0.0,
+    "NonPVExportViolation_kW": 8.88178419700125e-16,
+    "SimultaneousChargeDischargeHours": 0.0,
+    "SELCOExport_kWh": 0.0
+  },
+  "settlement_recorded_maxima": {
+    "ImportReconciliationError_kWh": 7.27595761418343e-12,
+    "ExportReconciliationError_kWh": 7.27595761418343e-12,
+    "CreditEnergyLimitViolation_kWh": 2.55795384873636e-13,
+    "CreditMonetaryLimitViolation_RM": 2.8421709430404e-14,
+    "CreditCarryRuleViolation_kWh": 0.0,
+    "MAQFormulaError_kWh": 0.0
+  },
+  "matched_tests": [
+    {
+      "Contrast": "Main",
+      "Tariff": "All",
+      "Primary": "MiSPEA2",
+      "Total": 24,
+      "Primary_wins": 19,
+      "Other_wins": 0,
+      "Not_significant": 5
+    },
+    {
+      "Contrast": "Added package",
+      "Tariff": "All",
+      "Primary": "MiSPEA2",
+      "Total": 6,
+      "Primary_wins": 2,
+      "Other_wins": 0,
+      "Not_significant": 4
+    },
+    {
+      "Contrast": "Initialisation",
+      "Tariff": "All",
+      "Primary": "Seeded-SPEA2",
+      "Total": 6,
+      "Primary_wins": 1,
+      "Other_wins": 0,
+      "Not_significant": 5
+    },
+    {
+      "Contrast": "Runtime",
+      "Tariff": "All",
+      "Primary": "MiSPEA2",
+      "Total": 15,
+      "Primary_wins": 0,
+      "Other_wins": 3,
+      "Not_significant": 12
+    }
+  ],
+  "range_Friedman_quality_p": [
+    6.974004557648313e-20,
+    1.0062534874019931e-13
+  ]
+}

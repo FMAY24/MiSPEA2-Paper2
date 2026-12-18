@@ -1,0 +1,223 @@
+{
+  "evidence_rows": 56,
+  "known_positive_PV_inverter_rows": 15,
+  "distinct_pairs": 11,
+  "ranges_PV_kWp_inverter_kWac": [
+    [
+      5.04,
+      7.68
+    ],
+    [
+      4.0,
+      6.0
+    ]
+  ],
+  "PV_inverter_and_BESS_fit_rows": [
+    10,
+    6
+  ],
+  "Q50_coefficients": [
+    1390.7763902249608,
+    1767.260151774359,
+    2095.504823311857,
+    1246.8047343529945
+  ],
+  "verified_selections": [
+    {
+      "regime": "NEM",
+      "role": "MinimumNPC",
+      "run": "P711-R022",
+      "x": [
+        4.48118706116163,
+        2.91743949294377,
+        0.0,
+        0.0
+      ],
+      "Q50_capital_RM": 11388.2,
+      "NPC_RM": 8295.969576362708,
+      "SSR_pct": 29.350763533702807,
+      "PV_evidence": "below",
+      "inverter_evidence": "below"
+    },
+    {
+      "regime": "NEM",
+      "role": "MaximumSSR",
+      "run": "P711-R005",
+      "x": [
+        8.68,
+        5.65104166666667,
+        20.7,
+        5.0
+      ],
+      "Q50_capital_RM": 71669.77,
+      "NPC_RM": 68883.17665612788,
+      "SSR_pct": 82.19001433669084,
+      "PV_evidence": "above",
+      "inverter_evidence": "within"
+    },
+    {
+      "regime": "NEM",
+      "role": "NormalisedCompromise",
+      "run": "P711-R047",
+      "x": [
+        4.61793317728314,
+        3.00646691229371,
+        11.3843971149412,
+        2.74985437558966
+      ],
+      "Q50_capital_RM": 39020.31,
+      "NPC_RM": 37315.226765495405,
+      "SSR_pct": 55.907573212994,
+      "PV_evidence": "below",
+      "inverter_evidence": "below"
+    },
+    {
+      "regime": "SELCO",
+      "role": "MinimumNPC",
+      "run": "P711-R211",
+      "x": [
+        1.17368325448931,
+        0.764116702141481,
+        0.0,
+        0.0
+      ],
+      "Q50_capital_RM": 2982.72,
+      "NPC_RM": 21541.692731362342,
+      "SSR_pct": 19.193543432968617,
+      "PV_evidence": "below",
+      "inverter_evidence": "below"
+    },
+    {
+      "regime": "SELCO",
+      "role": "MaximumSSR",
+      "run": "P711-R185",
+      "x": [
+        8.68,
+        5.65104166666667,
+        20.7,
+        5.0
+      ],
+      "Q50_capital_RM": 71669.77,
+      "NPC_RM": 72903.58263296816,
+      "SSR_pct": 82.19001433669084,
+      "PV_evidence": "above",
+      "inverter_evidence": "within"
+    },
+    {
+      "regime": "SELCO",
+      "role": "NormalisedCompromise",
+      "run": "P711-R195",
+      "x": [
+        4.26583491099502,
+        2.77723627017905,
+        8.68877554107858,
+        2.09873805340062
+      ],
+      "Q50_capital_RM": 31665.01,
+      "NPC_RM": 41791.006401523955,
+      "SSR_pct": 49.342546013134225,
+      "PV_evidence": "below",
+      "inverter_evidence": "below"
+    },
+    {
+      "regime": "ATAP",
+      "role": "MinimumNPC",
+      "run": "P711-R448",
+      "x": [
+        4.56081539683549,
+        2.96928085731477,
+        0.0,
+        0.0
+      ],
+      "Q50_capital_RM": 11590.57,
+      "NPC_RM": 15418.525883207278,
+      "SSR_pct": 29.452026411442056,
+      "PV_evidence": "below",
+      "inverter_evidence": "below"
+    },
+    {
+      "regime": "ATAP",
+      "role": "MaximumSSR",
+      "run": "P711-R371",
+      "x": [
+        8.68,
+        5.65104166666667,
+        20.7,
+        5.0
+      ],
+      "Q50_capital_RM": 71669.77,
+      "NPC_RM": 70554.03752840897,
+      "SSR_pct": 82.19001433669084,
+      "PV_evidence": "above",
+      "inverter_evidence": "within"
+    },
+    {
+      "regime": "ATAP",
+      "role": "NormalisedCompromise",
+      "run": "P711-R403",
+      "x": [
+        4.7142391874947,
+        3.07068024809719,
+        11.2331138337026,
+        2.71331252021802
+      ],
+      "Q50_capital_RM": 38905.16,
+      "NPC_RM": 41412.3760673707,
+      "SSR_pct": 55.75672376094134,
+      "PV_evidence": "below",
+      "inverter_evidence": "below"
+    }
+  ],
+  "fixed_replay": [
+    {
+      "Scenario": "NEM_RAKYAT_LEGACY_2026_COUNTERFACTUAL",
+      "X": [
+        7.08,
+        5,
+        5,
+        2.5
+      ],
+      "NPC_adjusted_RM": 27968.51825248107,
+      "SSR10": 0.4418926884277047,
+      "GridImport10_kWh": 38276.95278089423,
+      "GridExport10_kWh": 79115.29979463245,
+      "Feasible": true
+    },
+    {
+      "Scenario": "SELCO_2026_COUNTERFACTUAL",
+      "X": [
+        7.08,
+        5,
+        5,
+        2.5
+      ],
+      "NPC_adjusted_RM": 41176.31085835123,
+      "SSR10": 0.4418926884277047,
+      "GridImport10_kWh": 38276.95278089423,
+      "GridExport10_kWh": 0,
+      "Feasible": true
+    },
+    {
+      "Scenario": "ATAP_2026_COUNTERFACTUAL",
+      "X": [
+        7.08,
+        5,
+        5,
+        2.5
+      ],
+      "NPC_adjusted_RM": 33375.18958564887,
+      "SSR10": 0.4418926884277047,
+      "GridImport10_kWh": 38276.95278089423,
+      "GridExport10_kWh": 79115.29979463245,
+      "Feasible": true
+    }
+  ],
+  "median_distinct_repaired_vectors_per_run": {
+    "MOPSO": 191.0,
+    "MiSPEA2P711": 170.0,
+    "NSGAII": 178.0,
+    "PESAII": 178.0,
+    "SPEA2": 179.0,
+    "SeededSPEA2P711": 180.0
+  }
+}
