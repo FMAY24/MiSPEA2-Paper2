@@ -1,0 +1,73 @@
+function design = p711_repair_design(rawDecision,cfg,contract,costCase)
+%P711_REPAIR_DESIGN Apply an idempotent one-pass physical repair contract.
+% Copyright (c) 2026 Fam Deng Fong. MiSPEA2 P7.11.
+% Non-commercial research and teaching only under the accompanying LICENSE.
+% Retain this notice. Cite Fam Deng Fong in public results using this code.
+% Citation and terms: https://github.com/FMAY24/MiSPEA2-Paper2/tree/main/MiSPEA2
+arguments
+    rawDecision (1,4) double
+    cfg (1,1) struct = p711_config()
+    contract (1,1) struct = p711_load_contract(cfg)
+    costCase (1,1) string {mustBeMember(costCase,["Q25","Q50","Q75"])} = "Q50"
+end
+
+assert(all(isfinite(rawDecision)),"P711:DecisionFinite", ...
+    "All four decision variables must be finite.");
+physical = min(max(rawDecision,cfg.Lower),cfg.Upper);
+repairAction = "BOUNDS_AND_RATIOS";
+if physical(1)<=cfg.ZeroThreshold(1)
+    physical(:) = 0;
+    repairAction = "ZERO_PV_SYSTEM";
+else
+    dcToAc = contract.PVtoInverterRatio;
+    inverterLower = physical(1)/dcToAc(2);
+    inverterUpper = min(cfg.Upper(2),physical(1)/dcToAc(1));
+    physical(2) = min(max(physical(2),inverterLower),inverterUpper);
+    if physical(3)<cfg.BESSZeroVsMinimumSwitch_kWh
+        physical(3:4) = 0;
+        repairAction = "OPTIONAL_BESS_DISABLED";
+    else
+        powerToEnergy = contract.BESSPowerToEnergyRatio;
+        maximumEnergyByInverter = min(cfg.Upper(3), ...
+            physical(2)/powerToEnergy(1));
+        if maximumEnergyByInverter<cfg.MinimumNonzeroBESSEnergy_kWh- ...
+                cfg.PhysicalTolerance
+            physical(3:4) = 0;
+            repairAction = "BESS_DISABLED_BY_INVERTER_CAP";
+        else
+            physical(3) = min(max(physical(3), ...
+                cfg.MinimumNonzeroBESSEnergy_kWh),maximumEnergyByInverter);
+            minimumPower = physical(3)*powerToEnergy(1);
+            maximumPower = min([physical(3)*powerToEnergy(2), ...
+                physical(2),cfg.Upper(4)]);
+            physical(4) = min(max(physical(4),minimumPower),maximumPower);
+        end
+    end
+end
+
+[valid,physicalDiagnostics] = p711_validate_physical_decision(physical,cfg,contract);
+assert(valid,"P711:RepairContract", ...
+    "The repaired vector violates the physical contract by %.3g.", ...
+    physicalDiagnostics.MaximumViolation);
+pvRow = contract.CostModel(contract.CostModel.Component=="PV_INVERTER",:);
+bessRow = contract.CostModel(contract.CostModel.Component=="BESS",:);
+scaleName = "QuotationScale"+costCase;
+pvCapital = (pvRow.CoefPV_RM_per_kWp*physical(1)+ ...
+    pvRow.CoefInverter_RM_per_kW*physical(2))*pvRow.(scaleName);
+bessCapital = (bessRow.CoefBESSEnergy_RM_per_kWh*physical(3)+ ...
+    bessRow.CoefBESSPower_RM_per_kW*physical(4))*bessRow.(scaleName);
+design = struct('RawDecision',rawDecision,'PhysicalDecision',physical, ...
+    'RepairAction',repairAction, ...
+    'PackageID',string(sprintf('P711_%.3f_%.3f_%.3f_%.3f',physical)), ...
+    'PV_DC_kWp',physical(1),'Inverter_AC_kW',physical(2), ...
+    'BESS_Energy_kWh',physical(3), ...
+    'BESS_ContinuousOutput_kW',physical(4), ...
+    'BESS_RealisedPower_kW',min(physical(4),physical(2)), ...
+    'PVInverterInstalledCapital_RM',pvCapital, ...
+    'BESS_InstalledCapital_RM',bessCapital, ...
+    'BESS_ReplacementCapital_RM',bessCapital, ...
+    'SystemInitialCapital_RM',pvCapital+bessCapital, ...
+    'CostCase',costCase,'EvidenceClass', ...
+    "ANONYMOUS_MERGED_2026_EMPIRICAL_COST_SURFACE", ...
+    'AssumptionID',"P711_IDEMPOTENT_PHYSICAL_REPAIR_Q50");
+end

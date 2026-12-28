@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: Cite Fam Deng Fong for the four MiSPEA2 P7.11 source files. See LICENSE for research
+  and teaching conditions.
+type: software
+title: MiSPEA2 P7.11 for Residential AC Microgrid Sizing
+authors:
+- family-names: Fam
+  given-names: Deng Fong
+version: P7.11
+date-released: '2026-12-18'
+url: https://github.com/FMAY24/MiSPEA2-Paper2/tree/522f4ea49647b5dd5523ea7e34041778968aa5b1
+commit: 522f4ea49647b5dd5523ea7e34041778968aa5b1
+abstract: Microgrid-informed Strength Pareto Evolutionary Algorithm 2. Four MATLAB files
+  for the main search loop, informed initialisation, variation schedule and physical repair.
+  The wider benchmark has separate contributors.
+license-url: https://github.com/FMAY24/MiSPEA2-Paper2/blob/main/MiSPEA2/LICENSE

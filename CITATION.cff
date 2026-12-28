@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: Use the preferred citation for the four MiSPEA2 MATLAB modules by Fam Deng Fong.
+  Credit the wider Paper 2 benchmark separately. See the repository README for scope.
+type: software
+title: MiSPEA2 Paper 2 reproducibility package for residential AC microgrid sizing
+authors:
+- name: MiSPEA2-Paper2 contributors
+version: '1.4'
+date-released: '2026-12-18'
+url: https://github.com/FMAY24/MiSPEA2-Paper2
+preferred-citation:
+  type: software
+  title: MiSPEA2 P7.11 for Residential AC Microgrid Sizing
+  authors:
+  - family-names: Fam
+    given-names: Deng Fong
+  version: P7.11
+  year: 2026
+  date-released: '2026-12-18'
+  url: https://github.com/FMAY24/MiSPEA2-Paper2/tree/522f4ea49647b5dd5523ea7e34041778968aa5b1
+  commit: 522f4ea49647b5dd5523ea7e34041778968aa5b1

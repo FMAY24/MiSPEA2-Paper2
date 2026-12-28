@@ -2,6 +2,20 @@
 
 Reproducibility files for **Hybrid Strength Pareto Evolutionary Algorithm 2 for Finite-Budget Multi-Objective Sizing of Residential Alternating Current Microgrids under Malaysian Tariff Regimes**, manuscript v1.4.
 
+## Cite the MiSPEA2 MATLAB code
+
+**Copyright © 2026 Fam Deng Fong** applies to the [four MiSPEA2 P7.11 source files](MiSPEA2/). The Microgrid-informed Strength Pareto Evolutionary Algorithm 2 uses informed initialisation and scheduled variation for residential microgrid sizing.
+
+The [licence](MiSPEA2/LICENSE) permits free non-commercial research and teaching. Retain attribution on copies. **Cite Fam Deng Fong in public results** obtained under this licence using the original or modified code. Commercial use requires separate written permission.
+
+> **Fam Deng Fong** (2026). *MiSPEA2 P7.11 for Residential AC Microgrid Sizing*. MATLAB source code, version P7.11. [GitHub, original revision 522f4ea](https://github.com/FMAY24/MiSPEA2-Paper2/tree/522f4ea49647b5dd5523ea7e34041778968aa5b1).
+
+[Download the four files and licence](MATLAB/MiSPEA2-P711.zip) · [BibTeX](MiSPEA2/MiSPEA2.bib) · [Citation metadata](MiSPEA2/CITATION.cff)
+
+The four files depend on the wider study. Their licence and authorship notice apply only to these modules, including their counterparts in `MATLAB/Study.zip`. Credit the broader research and PlatEMO separately. The [original benchmark](https://github.com/FMAY24/MiSPEA2-Paper2/tree/522f4ea49647b5dd5523ea7e34041778968aa5b1) remains available unchanged.
+
+## Benchmark overview
+
 The study compares MiSPEA2, four baseline algorithms and a seeded SPEA2 control. It uses three fixed settlement scenarios, 30 matched seeds per scenario, a population of 24 and 192 evaluations per run. The 540 runs contain 103,680 candidate evaluations. The objective pair is ten-year adjusted net present cost (RM, lower is better) and lifetime self-sufficiency (higher is better).
 
 Read [S2 · Implementation](Supporting_information/S2.md) and [S3 · Complete results](Supporting_information/S3.md). The original [S2 Word file](Supporting_information/S2_original.docx) and [S3 Word file](Supporting_information/S3_original.docx) retain the historical v1.0 archive references. The Markdown editions update the access instructions. The data come from the corrected P7.11 experiment. Later sensitivity studies are outside this release.

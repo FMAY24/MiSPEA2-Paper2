@@ -1,0 +1,69 @@
+MiSPEA2 Research and Teaching Licence
+Version 1.0, 29 December 2026
+
+Copyright (c) 2026 Fam Deng Fong
+
+1. Covered source
+
+This licence applies only to the original MATLAB code by Fam Deng Fong in
+the following four MiSPEA2 P7.11 files, including the corresponding source
+in the Paper 2 archive at commit 522f4ea49647b5dd5523ea7e34041778968aa5b1.
+
+    MiSPEA2P711.m
+    p711_source_balanced_seed_bank.m
+    p711_hybrid_schedule.m
+    p711_repair_design.m
+
+In MATLAB/Study.zip the files are under
+    workspace/Priority7_11_Converter_And_Feasibility_Correction_2026-09-08/code/
+
+The licence covers the author's copyright interests in those files only.
+No rights are granted here to PlatEMO, other dependencies, other study
+files, datasets, figures, manuscripts or third-party material.
+
+2. Permission
+
+Subject to the conditions below, Fam Deng Fong grants you worldwide,
+non-exclusive, royalty-free permission to copy, run, study, modify and
+share the covered source solely for non-commercial research and teaching.
+These purposes include academic benchmarking, verification and replication.
+Commercial use requires separate written permission from the rights holder.
+
+3. Credit on copies
+
+Retain the copyright and author notices. Include this licence with any copy
+you share, including modified versions and substantial extracts. Add the
+copyright notice if a copy from the original archive lacks it. Identify
+your changes and their dates. Do not imply the author endorses a revision.
+Pass on the covered portions under these terms.
+
+4. Citation in public results
+
+If you rely on this licence and publicly report results obtained using
+the covered source or a modified version, you must credit Fam Deng Fong
+and cite the software. This includes articles, preprints, theses, reports,
+public presentations, teaching materials and online benchmark results.
+
+Use the following citation or an equivalent in the required citation style.
+
+    Fam Deng Fong (2026). MiSPEA2 P7.11 for Residential AC Microgrid Sizing.
+    MATLAB source code, version P7.11. GitHub.
+    https://github.com/FMAY24/MiSPEA2-Paper2/tree/522f4ea49647b5dd5523ea7e34041778968aa5b1
+
+Identify the author, software, version, year and source link in the
+reference list or next to the results. Where there is no reference list,
+a visible credit and software link in the material are sufficient. If
+you used modified code, describe the modification and identify the
+revision used. Anonymous review copies may defer identifying details
+until the work is made public. Citation does not confer co-authorship.
+
+5. Limits
+
+This licence applies to use under the permission granted here. It does
+not restrict independent implementations of the underlying method,
+exceptions provided by law, or rights granted separately, including
+applicable platform rights. It does not impose retroactive conditions
+on earlier acts. No patent or trade mark rights are granted.
+
+The software is supplied as is, without warranty, to the extent permitted
+by law. All rights outside the grant above are reserved.
