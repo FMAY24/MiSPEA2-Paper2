@@ -1,0 +1,22 @@
+{
+  "title": "MiSPEA2 P7.11 for Residential AC Microgrid Sizing (Manuscript v1.4 Reproducibility Package)",
+  "creators": [
+    {
+      "name": "Fam, Deng Fong"
+    }
+  ],
+  "description": "<p>Fam Deng Fong prepared this release of the Microgrid-informed Strength Pareto Evolutionary Algorithm 2 (MiSPEA2) for sizing residential photovoltaic, inverter and battery systems. The package accompanies manuscript v1.4. It includes the P7.11 MATLAB study, processed inputs, 540 archived runs, figure sources and verification scripts. The benchmark compares six methods across three Malaysian tariff scenarios using 30 matched seeds per scenario.</p><p><strong>Copyright (c) 2026 Fam Deng Fong.</strong> The <a href=\"https://github.com/FMAY24/MiSPEA2-Paper2/blob/v7.11.0/LICENSE\">MiSPEA2 Research and Teaching Licence v1.0</a> applies only to the four named MATLAB modules and their counterparts in MATLAB/Study.zip. Free use is limited to non-commercial research and teaching. Retain the notices and licence on copies. Credit Fam Deng Fong and cite the software in public results using the original or modified code. Commercial use requires separate written permission.</p><p>The wider study has separate contributors. No licence is granted here for the remaining study files, data, figures or third-party material. Obtain PlatEMO and MATLAB separately. See the <a href=\"https://github.com/FMAY24/MiSPEA2-Paper2/blob/v7.11.0/THIRD_PARTY_NOTICES.md\">dependency and attribution notices</a> and <a href=\"https://github.com/FMAY24/MiSPEA2-Paper2/releases/tag/v7.11.0\">GitHub release</a>.</p>",
+  "upload_type": "software",
+  "version": "v7.11.0",
+  "access_right": "open",
+  "license": "other-nc",
+  "keywords": [
+    "MiSPEA2",
+    "residential AC microgrids",
+    "multi-objective optimisation",
+    "photovoltaic systems",
+    "battery sizing",
+    "MATLAB",
+    "Malaysia"
+  ]
+}

@@ -6,13 +6,13 @@ Reproducibility files for **Hybrid Strength Pareto Evolutionary Algorithm 2 for 
 
 **Copyright © 2026 Fam Deng Fong** applies to the [four MiSPEA2 P7.11 source files](MiSPEA2/). The Microgrid-informed Strength Pareto Evolutionary Algorithm 2 uses informed initialisation and scheduled variation for residential microgrid sizing.
 
-The [licence](MiSPEA2/LICENSE) permits free non-commercial research and teaching. Retain attribution on copies. **Cite Fam Deng Fong in public results** obtained under this licence using the original or modified code. Commercial use requires separate written permission.
+The [licence](LICENSE) permits free non-commercial research and teaching. Retain attribution on copies. **Cite Fam Deng Fong in public results** obtained under this licence using the original or modified code. Commercial use requires separate written permission.
 
 > **Fam Deng Fong** (2026). *MiSPEA2 P7.11 for Residential AC Microgrid Sizing*. MATLAB source code, version P7.11. [GitHub, original revision 522f4ea](https://github.com/FMAY24/MiSPEA2-Paper2/tree/522f4ea49647b5dd5523ea7e34041778968aa5b1).
 
 [Download the four files and licence](MATLAB/MiSPEA2-P711.zip) · [BibTeX](MiSPEA2/MiSPEA2.bib) · [Citation metadata](MiSPEA2/CITATION.cff)
 
-The four files depend on the wider study. Their licence and authorship notice apply only to these modules, including their counterparts in `MATLAB/Study.zip`. Credit the broader research and PlatEMO separately. The [original benchmark](https://github.com/FMAY24/MiSPEA2-Paper2/tree/522f4ea49647b5dd5523ea7e34041778968aa5b1) remains available unchanged.
+The four files depend on the wider study. Their licence and authorship notice apply only to these modules, including their counterparts in `MATLAB/Study.zip`. Credit the broader research and PlatEMO separately. See [third-party notices](THIRD_PARTY_NOTICES.md). The [original benchmark](https://github.com/FMAY24/MiSPEA2-Paper2/tree/522f4ea49647b5dd5523ea7e34041778968aa5b1) remains available unchanged.
 
 ## Benchmark overview
 
@@ -79,5 +79,8 @@ The public package retains all 540 raw MAT files and 55 additional files byte-fo
 
 The frozen household inputs and tariff conventions are research assumptions. NEM, SELCO and Solar ATAP are alternative ten-year cases applied to the same profile. They do not form a sequential policy forecast. Equipment ratings are continuous model outputs. The benchmark establishes neither commercial availability nor approval to connect.
 
-When citing these materials, record the repository URL and the exact commit identifier alongside the manuscript version. No journal DOI or permanent archive DOI is assigned by this repository.
+## Cite the reproducibility package
 
+> Fam Deng Fong (2026). *MiSPEA2 P7.11 for Residential AC Microgrid Sizing (Manuscript v1.4 Reproducibility Package)*. Version [v7.11.0](https://github.com/FMAY24/MiSPEA2-Paper2/releases/tag/v7.11.0).
+
+This citation identifies the software release. Credit the research article and third-party software separately when applicable.
