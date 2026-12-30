@@ -1,5 +1,7 @@
 # MiSPEA2 for residential AC microgrid sizing
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25777964.svg)](https://doi.org/10.5281/zenodo.25777964)
+
 Reproducibility files for **Hybrid Strength Pareto Evolutionary Algorithm 2 for Finite-Budget Multi-Objective Sizing of Residential Alternating Current Microgrids under Malaysian Tariff Regimes**, manuscript v1.4.
 
 ## Cite the MiSPEA2 MATLAB code
@@ -10,7 +12,7 @@ The [licence](LICENSE) permits free non-commercial research and teaching. Retain
 
 > **Fam Deng Fong** (2026). *MiSPEA2 P7.11 for Residential AC Microgrid Sizing*. MATLAB source code, version P7.11. [GitHub, original revision 522f4ea](https://github.com/FMAY24/MiSPEA2-Paper2/tree/522f4ea49647b5dd5523ea7e34041778968aa5b1).
 
-[Download the four files and licence](MATLAB/MiSPEA2-P711.zip) · [BibTeX](MiSPEA2/MiSPEA2.bib) · [Citation metadata](MiSPEA2/CITATION.cff)
+[Cite the archived package](https://doi.org/10.5281/zenodo.25777964) · [Download the four files and licence](MATLAB/MiSPEA2-P711.zip) · [BibTeX](MiSPEA2/MiSPEA2.bib) · [Citation metadata](MiSPEA2/CITATION.cff)
 
 The four files depend on the wider study. Their licence and authorship notice apply only to these modules, including their counterparts in `MATLAB/Study.zip`. Credit the broader research and PlatEMO separately. See [third-party notices](THIRD_PARTY_NOTICES.md). The [original benchmark](https://github.com/FMAY24/MiSPEA2-Paper2/tree/522f4ea49647b5dd5523ea7e34041778968aa5b1) remains available unchanged.
 
@@ -81,6 +83,8 @@ The frozen household inputs and tariff conventions are research assumptions. NEM
 
 ## Cite the reproducibility package
 
-> Fam Deng Fong (2026). *MiSPEA2 P7.11 for Residential AC Microgrid Sizing (Manuscript v1.4 Reproducibility Package)*. Version [v7.11.0](https://github.com/FMAY24/MiSPEA2-Paper2/releases/tag/v7.11.0).
+> Fam Deng Fong (2026). *MiSPEA2 P7.11 for Residential AC Microgrid Sizing (Manuscript v1.4 Reproducibility Package)*. Version [v7.11.0](https://github.com/FMAY24/MiSPEA2-Paper2/releases/tag/v7.11.0). Zenodo. [https://doi.org/10.5281/zenodo.25777964](https://doi.org/10.5281/zenodo.25777964)
+
+[Download BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff) · [Archived source revision](https://github.com/FMAY24/MiSPEA2-Paper2/tree/1ec6e396507cdbaddf45ddd8867b48402cd0a74e)
 
 This citation identifies the software release. Credit the research article and third-party software separately when applicable.

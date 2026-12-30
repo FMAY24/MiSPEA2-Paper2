@@ -14,3 +14,5 @@ license-url: https://github.com/FMAY24/MiSPEA2-Paper2/blob/v7.11.0/LICENSE
 abstract: MiSPEA2 P7.11 and the manuscript v1.4 reproducibility package for residential AC microgrid
   sizing. Fam Deng Fong prepared the release and wrote the four MATLAB modules listed in LICENSE.
   Other study materials and dependencies are outside this licence.
+doi: 10.5281/zenodo.25777964
+commit: 1ec6e396507cdbaddf45ddd8867b48402cd0a74e
